@@ -1,4 +1,4 @@
-# Blender MCP Film
+# Blender MCP Castle
 
 An animated short film built in [Blender](https://www.blender.org/), driven by an AI assistant through the
 [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) and a free LLM API (NVIDIA Nemotron via
@@ -27,8 +27,8 @@ An animated short film built in [Blender](https://www.blender.org/), driven by a
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/blender-mcp-film.git
-cd blender-mcp-film
+git clone https://github.com/Nvdr-ysr/blender-mcp-castle.git
+cd blender-mcp-castle
 cp .env.example .env        # then paste your NVIDIA_API_KEY
 ```
 
